@@ -132,6 +132,7 @@ export async function zeigeSpiel(wurzel, eintrag, app) {
     meldung: (text) => app.meldung(text),
     meldeAenderung,
     meldeGewonnen,
+    muenzen: app.muenzen.fuer(modul.id),
     /** Spiel ist von selbst zu Ende gegangen (z. B. Block-Puzzle) → neues Spiel ohne „Vorheriges fortsetzen“ */
     neuesSpiel: () => starteNeu(zustand.variante, { abgeschlossen: true }),
   };

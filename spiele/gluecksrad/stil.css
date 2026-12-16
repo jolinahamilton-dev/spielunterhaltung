@@ -1,0 +1,20 @@
+.gr { width: 100%; max-width: 420px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: var(--a3); }
+.gr-rad { width: 100%; max-width: 300px; height: auto; color: var(--text); }
+.gr-scheibe { transform-origin: 0 0; }
+.gr-segment { stroke: var(--flaeche); stroke-width: 1; }
+.gr-zahl { font-size: 11px; font-weight: 700; text-anchor: middle; fill: #15181c; }
+.gr-symbol { fill: #15181c; }
+.gr-nabe { fill: var(--flaeche); stroke: var(--rand); }
+.gr-zeiger { fill: var(--text); stroke: var(--hg); stroke-width: 1.5; }
+.gr-ergebnis { min-height: 1.45em; margin: 0; text-align: center; font-weight: 600; }
+.gr-farben { display: grid; grid-template-columns: 1fr 1fr; gap: var(--a2); width: 100%; }
+.gr-farbe { display: grid; grid-template-columns: auto 1fr; column-gap: var(--a2); align-items: center; justify-items: start; text-align: left; min-height: var(--treffer); }
+.gr-farbe.aktiv { border-color: var(--akzent); box-shadow: inset 0 0 0 2px var(--akzent); }
+.gr-farbe .leise { grid-column: 1 / -1; font-size: .85rem; }
+.gr-punkt { width: 18px; height: 18px; border-radius: 50%; display: grid; place-items: center; }
+.gr-punkt svg { width: 11px; height: 11px; }
+.gr-drehen { min-width: 180px; min-height: var(--treffer); }
+.gr-knapp { margin: 0; min-height: 1.45em; }
+.gr-hilfe { width: 100%; }
+.gr-hilfe summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; }
+.gr-hilfe p { margin-bottom: var(--a2); }

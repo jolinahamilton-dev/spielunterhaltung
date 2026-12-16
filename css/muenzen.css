@@ -1,0 +1,12 @@
+/* Spieltisch: Münzleiste, Einsatzwahl, Bilanz */
+.mz-leiste { width: 100%; display: flex; flex-direction: column; align-items: center; gap: var(--a1); }
+.mz-zeile { width: 100%; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--a2); font-variant-numeric: tabular-nums; }
+.mz-stand { font-size: 1.25rem; }
+.mz-link { color: var(--akzent); }
+.mz-meldung { margin: 0; min-height: 1.4em; font-weight: 600; }
+.mz-einsatz { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--a1); }
+.mz-einsatz .knopf { min-width: 48px; min-height: 40px; }
+.mz-einsatz .knopf.aktiv { border-color: var(--akzent); box-shadow: inset 0 0 0 1px var(--akzent); }
+.mz-zahlen { font-variant-numeric: tabular-nums; }
+.mz-kurve { width: 100%; height: 120px; color: var(--akzent); }
+.mz-tabelle-huelle { overflow-x: auto; }

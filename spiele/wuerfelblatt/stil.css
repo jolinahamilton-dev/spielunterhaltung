@@ -1,0 +1,22 @@
+.wb { width: 100%; max-width: 480px; margin-inline: auto; display: flex; flex-direction: column; align-items: center; gap: var(--a3); }
+.wb-reihe { width: 100%; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--a2); }
+.wb-wuerfel { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 3px; background: none; border: 2px solid transparent; border-radius: var(--radius); cursor: pointer; color: inherit; font: inherit; }
+.wb-wuerfel:disabled { cursor: default; }
+.wb-wuerfel svg { width: 100%; max-width: 72px; height: auto; aspect-ratio: 1; }
+.wb-wuerfel small { min-height: 1.3em; font-weight: 700; }
+.wb-wuerfel.wb-fest { border-color: var(--akzent); background: var(--akzent-sanft); }
+.wb-koerper { fill: #fdfbf6; stroke: #aaa292; stroke-width: 1.5; }
+.wb-auge { fill: #232831; }
+.wb-status { margin: 0; min-height: 1.5em; font-weight: 600; text-align: center; }
+.wb-breit { width: 100%; min-height: 48px; }
+.wb-blatt { width: 100%; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: var(--a1); }
+.wb-feld { display: flex; align-items: center; justify-content: space-between; gap: var(--a2); min-height: 44px; padding: var(--a1) var(--a3); text-align: left; background: var(--flaeche); border: 1px solid var(--rand); border-radius: var(--radius-klein); color: inherit; font: inherit; cursor: pointer; }
+.wb-feld:disabled { cursor: default; }
+.wb-feld.wb-belegt { background: var(--flaeche-2); }
+.wb-name { display: flex; flex-direction: column; }
+.wb-punkte { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wb-summe { margin: 0; min-height: 1.5em; font-size: 1.2rem; font-weight: 700; }
+.wb-tabelle { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.wb-tabelle th, .wb-tabelle td { padding: 2px var(--a4); border-bottom: 1px solid var(--rand); text-align: left; }
+.wb-tabelle .wb-treffer { background: var(--akzent-sanft); outline: 2px solid var(--akzent); }
+.wb-regeln { margin: 0; font-size: .9rem; text-align: center; }

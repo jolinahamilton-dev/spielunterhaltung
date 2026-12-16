@@ -122,6 +122,36 @@ export const SPIELE = [
     },
   },
   {
+    id: 'walze', name: 'Walze', symbol: SPIEL_SYMBOLE.walze,
+    beschreibung: 'Drei Walzen drehen – mit Spielmünzen.',
+    laden: () => import('./walze/index.js'),
+  },
+  {
+    id: 'gluecksrad', name: 'Glücksrad', symbol: SPIEL_SYMBOLE.gluecksrad,
+    beschreibung: 'Auf eine Farbe setzen und das Rad drehen – mit Spielmünzen.',
+    laden: () => import('./gluecksrad/index.js'),
+  },
+  {
+    id: 'kugelfall', name: 'Kugelfall', symbol: SPIEL_SYMBOLE.kugelfall,
+    beschreibung: 'Eine Kugel fällt durchs Nagelbrett in Fächer – mit Spielmünzen.',
+    laden: () => import('./kugelfall/index.js'),
+  },
+  {
+    id: 'hoeher-tiefer', name: 'Höher oder tiefer', symbol: SPIEL_SYMBOLE['hoeher-tiefer'],
+    beschreibung: 'Die nächste Karte schätzen und den Topf rechtzeitig sichern – mit Spielmünzen.',
+    laden: () => import('./hoeher-tiefer/index.js'),
+  },
+  {
+    id: 'wuerfelblatt', name: 'Würfelblatt', symbol: SPIEL_SYMBOLE['wuerfelblatt'],
+    beschreibung: 'Fünf Würfel, drei Würfe, elf Felder – Auszahlung nach Punkten, mit Spielmünzen.',
+    laden: () => import('./wuerfelblatt/index.js'),
+  },
+  {
+    id: 'einundzwanzig', name: '21', symbol: SPIEL_SYMBOLE['einundzwanzig'],
+    beschreibung: 'Näher an 21 kommen als der Geber – mit Spielmünzen.',
+    laden: () => import('./einundzwanzig/index.js'),
+  },
+  {
     id: 'test-raster', name: 'Lichter (Test)', symbol: SPIEL_SYMBOLE.test, entwicklung: true,
     beschreibung: 'Prüfspiel für das Grundgerüst: alle Felder ausschalten.',
     laden: () => import('./test-raster/index.js'),

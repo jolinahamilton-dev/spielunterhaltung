@@ -1,5 +1,10 @@
 # Änderungen
 
+## 1.7.0 – 16.12.2026
+- Neu: **Spieltisch** mit sechs Spielen um reine Spielmünzen (nichts zu kaufen, nichts auszuzahlen): **Walze**, **Glücksrad**, **Kugelfall**, **Höher oder tiefer**, **Würfelblatt** und **21**
+- Gemeinsame Münzkasse (Start 500, bei leerer Kasse kostenlos auffüllen)
+- Neue Seite **Münzbilanz**: gesetzt, gewonnen und Ergebnis je Spiel für heute, 7 Tage und insgesamt, größter Gewinn/Verlust und Verlauf; Auffüllen zählt nie als Gewinn
+
 ## 1.6.0 – 09.11.2026
 - Neu: **Ziegelbruch** (Bälle schießen, Blöcke Stück für Stück abbauen; Level mit Ziel oder endlos mit nachrückenden Reihen)
 - Neu: **Blasenschuss** (gleichfarbige Blasen abschießen, lose Blasen fallen ab; Level mit Ziel oder endlos)

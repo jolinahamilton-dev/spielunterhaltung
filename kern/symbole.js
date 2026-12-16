@@ -14,6 +14,7 @@ export const ICONS = Object.freeze({
   info: svg('<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/>'),
   schliessen: svg('<path d="M6 6l12 12M18 6L6 18"/>'),
   auswahl: svg('<path d="M7 10l5 5 5-5"/>'),
+  muenzen: svg('<ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/>'),
 });
 
 /** Spiel-Symbole für die Kacheln (48×48, gefüllt mit Akzent-/Spielfarben) */
@@ -122,6 +123,37 @@ export const SPIEL_SYMBOLE = Object.freeze({
     </g>
     <path d="M24 33v-7" stroke="var(--akzent)" stroke-width="2" stroke-dasharray="2 2.4" fill="none"/>
     <circle cx="24" cy="39.5" r="5.6" fill="var(--akzent)" stroke="currentColor" stroke-width="1.2"/>`),
+  walze: kachel(`
+    <rect x="3" y="11" width="42" height="26" rx="5" fill="none" stroke="currentColor" stroke-width="2.2"/>
+    <path d="M17 11v26M31 11v26" stroke="currentColor" stroke-width="1.5" opacity=".55"/>
+    <path d="M10 17s-4 5-4 8a4 4 0 0 0 8 0c0-3-4-8-4-8z" fill="var(--spielfarbe-5)"/>
+    <path d="M24 17l2 5h5l-4 3.5 1.5 5.5-4.5-3-4.5 3 1.5-5.5-4-3.5h5z" fill="var(--spielfarbe-2)"/>
+    <path d="M33.5 21l3.5 3 2-5 2 5 3.500-3-1.5 9h-8z" fill="var(--spielfarbe-1)"/>`),
+  gluecksrad: kachel(`
+    <path d="M24 26V8a18 18 0 0 1 18 18z" fill="var(--spielfarbe-5)"/>
+    <path d="M24 26h18a18 18 0 0 1-18 18z" fill="var(--spielfarbe-1)"/>
+    <path d="M24 26v18A18 18 0 0 1 6 26z" fill="var(--spielfarbe-3)"/>
+    <path d="M24 26H6A18 18 0 0 1 24 8z" fill="var(--spielfarbe-6)"/>
+    <circle cx="24" cy="26" r="18" fill="none" stroke="currentColor" stroke-width="2.2"/>
+    <circle cx="24" cy="26" r="4" fill="var(--hg)" stroke="currentColor" stroke-width="2"/>
+    <path d="M19 2h10l-5 10z" fill="currentColor"/>`),
+  kugelfall: kachel(`
+    <g fill="currentColor" opacity=".6"><circle cx="18" cy="16" r="2"/><circle cx="30" cy="16" r="2"/><circle cx="12" cy="24" r="2"/><circle cx="24" cy="24" r="2"/><circle cx="36" cy="24" r="2"/><circle cx="6" cy="32" r="2"/><circle cx="18" cy="32" r="2"/><circle cx="30" cy="32" r="2"/><circle cx="42" cy="32" r="2"/></g>
+    <circle cx="24" cy="8" r="5" fill="var(--akzent)"/>
+    <path d="M4 37v7h40v-7M14 37v7M24 37v7M34 37v7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>`),
+  'hoeher-tiefer': kachel(`
+    <rect x="6" y="9" width="22" height="31" rx="4" fill="none" stroke="currentColor" stroke-width="2.4"/>
+    <path d="M17 17l6 7.5-6 7.5-6-7.5z" fill="var(--spielfarbe-0)"/>
+    <path d="M37 9l7 11H30z" fill="var(--akzent)"/><path d="M37 40l-7-11h14z" fill="currentColor" opacity=".55"/>`),
+  wuerfelblatt: kachel(`
+    <rect x="4" y="6" width="24" height="24" rx="5" fill="none" stroke="currentColor" stroke-width="2.4"/>
+    <g fill="currentColor"><circle cx="10" cy="12" r="2.4"/><circle cx="16" cy="18" r="2.4"/><circle cx="22" cy="24" r="2.4"/></g>
+    <rect x="22" y="22" width="22" height="22" rx="5" fill="var(--akzent)"/>
+    <g fill="var(--hg)"><circle cx="28" cy="28" r="2.4"/><circle cx="38" cy="28" r="2.4"/><circle cx="28" cy="38" r="2.4"/><circle cx="38" cy="38" r="2.4"/></g>`),
+  einundzwanzig: kachel(`
+    <g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="6" y="8" width="22" height="31" rx="4" transform="rotate(-9 17 23)"/></g>
+    <rect x="20" y="10" width="22" height="31" rx="4" fill="var(--flaeche)" stroke="currentColor" stroke-width="2.2"/>
+    <text x="31" y="31" font-size="14" text-anchor="middle" fill="var(--akzent)" font-family="system-ui" font-weight="700">21</text>`),
   wortsuche: kachel(`
     <g font-family="system-ui" font-weight="700" font-size="9" text-anchor="middle" fill="currentColor" opacity=".55">
       <text x="9" y="13">K</text><text x="20" y="13">A</text><text x="31" y="13">T</text><text x="42" y="13">Z</text>

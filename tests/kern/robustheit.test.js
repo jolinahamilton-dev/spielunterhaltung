@@ -9,6 +9,7 @@ import { erstelleZufall, neuerSeed } from '../../kern/zufall.js';
 import { erstelleFarben } from '../../kern/farben.js';
 import { erstelleWorker } from '../../kern/worker-helfer.js';
 import * as eingabe from '../../kern/eingabe.js';
+import { erstelleMuenzen } from '../../kern/muenzen.js';
 import { falscherSpeicher } from './hilfen.js';
 
 const BOESE = '<img src=x data-boese="1"><script data-boese="1">window.__boese=1</script>';
@@ -32,6 +33,7 @@ function falscherKontext(modul, signal) {
     meldeAenderung() {},
     meldeGewonnen() {},
     neuesSpiel() {},
+    muenzen: erstelleMuenzen(speicher).fuer(modul.id),
   };
 }
 

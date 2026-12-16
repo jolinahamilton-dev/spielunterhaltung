@@ -11,6 +11,8 @@ import { zeigeEinstellungen, zeigeStatistik, zeigeInfo } from './seiten.js';
 import { starteServiceWorker, erstelleInstallation } from './update.js';
 import { findeSpiel, SPIELE } from '../spiele/registry.js';
 import { erstelleUebersicht } from './uebersicht.js';
+import { erstelleMuenzen } from './muenzen.js';
+import { zeigeBilanz } from './bilanz.js';
 
 const meldungen = h('div', { class: 'meldungen', 'aria-live': 'polite' });
 document.body.append(meldungen);
@@ -40,6 +42,7 @@ const app = {
   farben: erstelleFarben(einstellungen),
   installation: erstelleInstallation(),
   uebersicht: erstelleUebersicht(speicher, SPIELE.map((s) => s.id)),
+  muenzen: erstelleMuenzen(speicher),
 };
 
 // Browser bitten, die Spielstände nicht bei Platzmangel zu löschen
@@ -72,6 +75,7 @@ beobachteRoute(async (route) => {
     } else if (route.name === 'einstellungen') neu = zeigeEinstellungen(wurzel, app);
     else if (route.name === 'statistik') neu = zeigeStatistik(wurzel, app);
     else if (route.name === 'info') neu = zeigeInfo(wurzel, app);
+    else if (route.name === 'bilanz') neu = zeigeBilanz(wurzel, app);
     else neu = zeigeStartseite(wurzel, app);
   } catch (f) {
     console.error(f);

@@ -112,6 +112,7 @@ export function zeigeStartseite(wurzel, app) {
     h('header', { class: 'start-kopf' },
       titel,
       h('nav', { class: 'start-nav', 'aria-label': 'Weitere Seiten' },
+        h('a', { class: 'knopf symbol-knopf', href: '#/bilanz', title: 'Münzbilanz', 'aria-label': 'Münzbilanz' }, symbol(ICONS.muenzen)),
         h('a', { class: 'knopf symbol-knopf', href: '#/statistik', title: 'Statistik', 'aria-label': 'Statistik' }, symbol(ICONS.statistik)),
         h('a', { class: 'knopf symbol-knopf', href: '#/einstellungen', title: 'Einstellungen', 'aria-label': 'Einstellungen' }, symbol(ICONS.einstellungen)),
         h('a', { class: 'knopf symbol-knopf', href: '#/info', title: 'Info', 'aria-label': 'Info' }, symbol(ICONS.info)),

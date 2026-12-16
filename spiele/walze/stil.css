@@ -1,0 +1,17 @@
+.wz { width: 100%; max-width: 420px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: var(--a3); }
+.wz-walzen { display: flex; gap: var(--a2); width: 100%; justify-content: center; }
+.wz-walze { width: 30%; max-width: 110px; aspect-ratio: 1; display: grid; place-items: center; background: var(--flaeche); border: 1px solid var(--rand); border-radius: var(--radius); box-shadow: var(--schatten); }
+.wz-walze .wz-bild { width: 70%; height: 70%; }
+.wz-leer { font-size: 2rem; color: var(--text-leise); }
+.wz-ergebnis { min-height: 1.45em; margin: 0; text-align: center; font-weight: 600; }
+.wz-drehen { min-width: 180px; min-height: var(--treffer); }
+.wz-knapp { margin: 0; min-height: 1.45em; }
+.wz-tabelle { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.wz-tabelle caption { text-align: left; color: var(--text-leise); padding-bottom: var(--a1); }
+.wz-tabelle td { border-top: 1px solid var(--rand); padding: var(--a1) 0; vertical-align: middle; }
+.wz-mini { display: inline-flex; vertical-align: middle; width: 70px; margin-right: var(--a2); gap: 2px; }
+.wz-mini .wz-bild { width: 22px; height: 22px; }
+.wz-faktor { text-align: right; font-weight: 700; white-space: nowrap; }
+.wz-hilfe { width: 100%; }
+.wz-hilfe summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; }
+.wz-hilfe p { margin-bottom: var(--a2); }
