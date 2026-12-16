@@ -1,12 +1,12 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "description": "Ruhige Spiele zum Abschalten – offline, ohne Werbung, ohne Töne",
   "homepage": "https://github.com/jolinahamilton-dev/spielunterhaltung",
   "license": "ISC",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jolinahamilton-dev/spielunterhaltung/releases/download/v1.6.0/spielunterhaltung-1.6.0-win.zip",
-      "hash": "2d9f7c3a4d8d24b0178e813908f4443137e29aa4bcfa4f922e37e9b08dd6aa14"
+      "url": "https://github.com/jolinahamilton-dev/spielunterhaltung/releases/download/v1.7.0/spielunterhaltung-1.7.0-win.zip",
+      "hash": "29ce8a970872485646a5fbcdfd1933afa803684a086821baf92fa6402a801329"
     }
   },
   "shortcuts": [
